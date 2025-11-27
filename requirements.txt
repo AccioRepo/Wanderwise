@@ -1,0 +1,8 @@
+streamlit
+pandas
+scikit-learn
+spacy
+rank-bm25
+folium
+streamlit-folium
+sentence-transformers
